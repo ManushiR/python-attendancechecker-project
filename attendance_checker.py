@@ -8,14 +8,15 @@ Original file is located at
 """
 
 student_name = input("Enter your name: ")
-  total_classes = int(input("Enter the total number of classes held: "))
-  attended_classes = int(input("Enter the number of classes you attended: "))
+student_course = input("Enter your course: ")
+total_classes = int(input("Enter the total number of classes held: "))
+attended_classes = int(input("Enter the number of classes you attended: "))
 
-  attendance_percentage = (attended_classes / total_classes) * 100
+attendance_percentage = (attended_classes / total_classes) * 100
 
-  if attendance_percentage >= 75:
+if attendance_percentage >= 75:
     print("Percentage: ", attendance_percentage)
     print("You are eligible to sit in the exam.")
-  else:
+else:
     print("Percentage: ", attendance_percentage)
     print("You are not eligible to sit in the exam")
